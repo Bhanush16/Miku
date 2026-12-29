@@ -1,0 +1,8 @@
+.env
+data/
+memory.json
+notes.json
+tasks.json
+__pycache__/
+.venv/
+venv/
